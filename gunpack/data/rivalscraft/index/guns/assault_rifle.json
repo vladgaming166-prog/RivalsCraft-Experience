@@ -1,0 +1,8 @@
+{
+  "name": "rivalscraft.gun.assault_rifle.name",
+  "display": "rivalscraft:assault_rifle_display",
+  "data": "rivalscraft:assault_rifle_data",
+  "tooltip": "rivalscraft.gun.assault_rifle.desc",
+  "type": "rifle",
+  "sort": 1
+}

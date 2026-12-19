@@ -1,0 +1,6 @@
+{
+  "namespace": "rivalscraft",
+  "dependencies": {
+    "tacz": "[1.1.4,)"
+  }
+}

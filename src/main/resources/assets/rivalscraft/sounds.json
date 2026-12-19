@@ -1,0 +1,164 @@
+{
+  "gun.assault.shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/assault_rifle/shoot",
+        "volume": 0.7
+      }
+    ]
+  },
+  "gun.assault.reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/assault_rifle/reload",
+        "volume": 0.6
+      }
+    ]
+  },
+  "gun.assault.draw": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/assault_rifle/draw",
+        "volume": 0.5
+      }
+    ]
+  },
+  "gun.sniper.shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/sniper_rifle/shoot",
+        "volume": 0.85
+      }
+    ]
+  },
+  "gun.sniper.reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/sniper_rifle/reload",
+        "volume": 0.6
+      }
+    ]
+  },
+  "gun.sniper.draw": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/sniper_rifle/draw",
+        "volume": 0.5
+      }
+    ]
+  },
+  "gun.handgun.shoot": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/handgun/shoot",
+        "volume": 0.65
+      }
+    ]
+  },
+  "gun.handgun.reload": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/handgun/reload",
+        "volume": 0.55
+      }
+    ]
+  },
+  "gun.handgun.draw": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:gun/handgun/draw",
+        "volume": 0.5
+      }
+    ]
+  },
+  "slide": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:player/slide",
+        "volume": 0.55
+      }
+    ]
+  },
+  "punch": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:player/punch",
+        "volume": 0.7
+      }
+    ]
+  },
+  "grenade.throw": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:grenade/throw",
+        "volume": 0.6
+      }
+    ]
+  },
+  "grenade.explode": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:grenade/explode",
+        "volume": 0.9
+      }
+    ]
+  },
+  "ui.click": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:ui/click",
+        "volume": 0.4
+      }
+    ]
+  },
+  "ui.score": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:ui/score",
+        "volume": 0.55
+      }
+    ]
+  },
+  "ui.win": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:ui/win",
+        "volume": 0.7
+      }
+    ]
+  },
+  "ui.lose": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:ui/lose",
+        "volume": 0.7
+      }
+    ]
+  },
+  "ui.countdown": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "rivalscraft:ui/countdown",
+        "volume": 0.6
+      }
+    ]
+  }
+}

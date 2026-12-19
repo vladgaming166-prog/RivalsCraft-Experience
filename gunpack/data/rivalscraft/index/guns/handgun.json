@@ -1,0 +1,8 @@
+{
+  "name": "rivalscraft.gun.handgun.name",
+  "display": "rivalscraft:handgun_display",
+  "data": "rivalscraft:handgun_data",
+  "tooltip": "rivalscraft.gun.handgun.desc",
+  "type": "pistol",
+  "sort": 3
+}

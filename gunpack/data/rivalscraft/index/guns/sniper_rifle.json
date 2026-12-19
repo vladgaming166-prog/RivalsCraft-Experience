@@ -1,0 +1,8 @@
+{
+  "name": "rivalscraft.gun.sniper_rifle.name",
+  "display": "rivalscraft:sniper_rifle_display",
+  "data": "rivalscraft:sniper_rifle_data",
+  "tooltip": "rivalscraft.gun.sniper_rifle.desc",
+  "type": "sniper",
+  "sort": 2
+}

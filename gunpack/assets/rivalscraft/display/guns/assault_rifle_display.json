@@ -1,0 +1,79 @@
+{
+  "model": "rivalscraft:gun/assault_rifle_geo",
+  "texture": "rivalscraft:gun/uv/assault_rifle",
+  "hud": "rivalscraft:gun/hud/assault_rifle",
+  "slot": "rivalscraft:gun/slot/assault_rifle",
+  "animation": "rivalscraft:assault_rifle",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "iron_zoom": 1.25,
+  "model_fov": 60,
+  "zoom_model_fov": 42,
+  "muzzle_flash": {
+    "type": "renew",
+    "scale": 0.55
+  },
+  "sounds": {
+    "shoot": "rivalscraft:assault_rifle/shoot",
+    "shoot_3p": "rivalscraft:assault_rifle/shoot",
+    "draw": "rivalscraft:assault_rifle/draw",
+    "put_away": "rivalscraft:assault_rifle/draw",
+    "reload_tactical": "rivalscraft:assault_rifle/reload",
+    "reload_empty": "rivalscraft:assault_rifle/reload"
+  },
+  "offhand_show": {
+    "pos": [
+      3,
+      16,
+      2
+    ],
+    "rotate": [
+      0,
+      0,
+      50
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [
+        -3,
+        16,
+        2
+      ],
+      "rotate": [
+        -180,
+        0,
+        110
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

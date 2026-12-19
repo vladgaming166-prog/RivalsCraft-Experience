@@ -1,0 +1,79 @@
+{
+  "model": "rivalscraft:gun/handgun_geo",
+  "texture": "rivalscraft:gun/uv/handgun",
+  "hud": "rivalscraft:gun/hud/handgun",
+  "slot": "rivalscraft:gun/slot/handgun",
+  "animation": "rivalscraft:handgun",
+  "use_default_animation": "pistol",
+  "third_person_animation": "default",
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "iron_zoom": 1.15,
+  "model_fov": 60,
+  "zoom_model_fov": 42,
+  "muzzle_flash": {
+    "type": "renew",
+    "scale": 0.55
+  },
+  "sounds": {
+    "shoot": "rivalscraft:handgun/shoot",
+    "shoot_3p": "rivalscraft:handgun/shoot",
+    "draw": "rivalscraft:handgun/draw",
+    "put_away": "rivalscraft:handgun/draw",
+    "reload_tactical": "rivalscraft:handgun/reload",
+    "reload_empty": "rivalscraft:handgun/reload"
+  },
+  "offhand_show": {
+    "pos": [
+      3,
+      16,
+      2
+    ],
+    "rotate": [
+      0,
+      0,
+      50
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [
+        -3,
+        16,
+        2
+      ],
+      "rotate": [
+        -180,
+        0,
+        110
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

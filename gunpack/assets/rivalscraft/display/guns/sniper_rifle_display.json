@@ -1,0 +1,79 @@
+{
+  "model": "rivalscraft:gun/sniper_rifle_geo",
+  "texture": "rivalscraft:gun/uv/sniper_rifle",
+  "hud": "rivalscraft:gun/hud/sniper_rifle",
+  "slot": "rivalscraft:gun/slot/sniper_rifle",
+  "animation": "rivalscraft:sniper_rifle",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "iron_zoom": 2.8,
+  "model_fov": 60,
+  "zoom_model_fov": 28,
+  "muzzle_flash": {
+    "type": "renew",
+    "scale": 0.9
+  },
+  "sounds": {
+    "shoot": "rivalscraft:sniper_rifle/shoot",
+    "shoot_3p": "rivalscraft:sniper_rifle/shoot",
+    "draw": "rivalscraft:sniper_rifle/draw",
+    "put_away": "rivalscraft:sniper_rifle/draw",
+    "reload_tactical": "rivalscraft:sniper_rifle/reload",
+    "reload_empty": "rivalscraft:sniper_rifle/reload"
+  },
+  "offhand_show": {
+    "pos": [
+      3,
+      16,
+      2
+    ],
+    "rotate": [
+      0,
+      0,
+      50
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [
+        -3,
+        16,
+        2
+      ],
+      "rotate": [
+        -180,
+        0,
+        110
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

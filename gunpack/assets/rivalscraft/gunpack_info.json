@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "pack.rivalscraft.gunpack.name",
+  "desc": "pack.rivalscraft.gunpack.desc",
+  "license": "All Rights Reserved",
+  "authors": [
+    "RivalsCraft"
+  ],
+  "date": "2026-12-19",
+  "logo": "rivalscraft:textures/pack.png"
+}
